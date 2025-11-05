@@ -1,5 +1,7 @@
 # Rendi MCP Server
 
+[![smithery badge](https://smithery.ai/badge/@ctaylor86/rendi-mcp-server)](https://smithery.ai/server/@ctaylor86/rendi-mcp-server)
+
 A Model Context Protocol (MCP) server that provides cloud-based FFmpeg processing capabilities through the [Rendi API](https://rendi.dev). This server enables AI assistants to run FFmpeg commands in the cloud without local installation or infrastructure.
 
 ## Features
