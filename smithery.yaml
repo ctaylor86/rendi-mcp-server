@@ -1,0 +1,16 @@
+runtime: "container"
+build:
+  dockerfile: "Dockerfile"
+  dockerBuildPath: "."
+startCommand:
+  type: "http"
+  configSchema:
+    type: "object"
+    properties:
+      rendiApiKey:
+        type: "string"
+        title: "Rendi API Key"
+        description: "Your Rendi API key for FFmpeg cloud processing. Get your API key at https://rendi.dev"
+    required: ["rendiApiKey"]
+  exampleConfig:
+    rendiApiKey: "your-rendi-api-key-here"
