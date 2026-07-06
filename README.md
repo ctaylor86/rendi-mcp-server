@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ctaylor86-rendi-mcp-server-badge.png)](https://mseep.ai/app/ctaylor86-rendi-mcp-server)
+
 # Rendi MCP Server
 
 A Model Context Protocol (MCP) server that provides cloud-based FFmpeg processing capabilities through the [Rendi API](https://rendi.dev). This server enables AI assistants to run FFmpeg commands in the cloud without local installation or infrastructure.
